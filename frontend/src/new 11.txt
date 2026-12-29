@@ -1,0 +1,8 @@
+git: is a local source code repository
+github: is a remote source code repository
+render: is a runtime engine for backend apps like node runtime environment/spring boot/ python django rest api etc.
+vercel: is a runtime engine for front end appls like react/angular/vue etc
+
+set up git in out project
+push the project into github
+login into render and deploy
