@@ -6,3 +6,12 @@ vercel: is a runtime engine for front end appls like react/angular/vue etc
 set up git in out project
 push the project into github
 login into render and deploy
+
+git init
+git add .
+git status
+git commit -m "first commit"
+git config --global user.email"hemantharjun80@gmail.com"
+git config --global user.name"hemantharjun80-stack"
+git remote add origin htts:
+git push origin master.
