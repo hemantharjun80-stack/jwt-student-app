@@ -7,7 +7,7 @@ require("dotenv").config();
 const app = express();
  
 const allowedOrigins = [
-    "https://jwt-student-app2.vercel.app/",
+    "https://jwt-student-app2.vercel.app",
     process.env.CLIENT_URL
 ].filter(Boolean);
 
