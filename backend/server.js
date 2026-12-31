@@ -32,16 +32,21 @@ let students = [
  
 async function initializeUser() {
     const hashedPassword = await bcrypt.hash("admin123", 10);
-    users.push({
+
+    users = [{
         id: 1,
         username: "admin",
         password: hashedPassword
-    });
+    }];
+
+    console.log("Default admin user created");
 }
  
 // POST /api/login - public login endpoint
 app.post("/api/login", async (req, res) => {
     const { username, password } = req.body;
+	console.log("Login attempt:", username);
+	console.log("Available users:", users.map(u => u.username));
  
     const user = users.find(u => u.username === username);
  
